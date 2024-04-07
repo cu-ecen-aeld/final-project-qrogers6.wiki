@@ -20,21 +20,20 @@ Raspberry Pi 3B will be used for this project
 * [PyPI - websockets](https://pypi.org/project/websockets/?ref=polygon.io)
 
 # Previously Discussed Content
-* Custom Linux Image build creation using Buildroot
+* Custom Linux Image build creation using Buildroot (AESD Assignments 4, 5, 7, 8, and 9)
 
 # New Content
 * Building a Linux image for the Raspberry Pi hardware platform
-* Python on Raspberry Pi with Buildroot
-* polygon.io stock API
+* Python on Raspberry Pi with Buildroot - [Polygon.io + Python: Unlocking Real-Time and Historical Stock Market Data](https://polygon.io/blog/polygon-io-with-python-for-stock-market-data)
+* polygon.io stock API - [Stocks API Documentation](https://polygon.io/docs/stocks/getting-started)
 
 # Shared Material
-* [Polygon.io + Python: Unlocking Real-Time and Historical Stock Market Data](https://polygon.io/blog/polygon-io-with-python-for-stock-market-data)
-* [Stocks API Documentation](https://polygon.io/docs/stocks/getting-started)
+N/A
 
 # Source Code Organization
 Buildroot Repository will be hosted at [Buildroot Repository](https://github.com/cu-ecen-aeld/final-project-qrogers6)
 
-Stock analysis Application code will be hosted at [TBD]
+Stock analysis Application code will be hosted at [Generated Stock Portfolio](https://github.com/qrogers6/final-project-assignment-qrogers)
 
 # Schedule Page
 The schedule page can be found [here](https://github.com/users/qrogers6/projects/1/views/1?groupedBy%5BcolumnId%5D=88040031)
