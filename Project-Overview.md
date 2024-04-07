@@ -7,7 +7,7 @@ This project is to develop an embedded system application capable of analyzing e
 * Utilize Buildroot to generate an embedded Linux system to run on a Raspberry Pi
 
 ## Block Diagram
-![image](https://github.com/cu-ecen-aeld/final-project-qrogers6/assets/22581776/3195113c-232f-4040-8737-60f325044847)
+![image](https://github.com/cu-ecen-aeld/final-project-qrogers6/assets/22581776/317dbd21-ff28-4862-a7a7-89713db234c6)
 
 # Target Build System
 Buildroot will be utilized as the build system for this project.
