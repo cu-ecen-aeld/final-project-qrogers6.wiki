@@ -37,4 +37,4 @@ Buildroot Repository will be hosted at [Buildroot Repository](https://github.com
 Stock analysis Application code will be hosted at [TBD]
 
 # Schedule Page
-The schedule page can be found at [TODO]
+The schedule page can be found [here](https://github.com/users/qrogers6/projects/1/views/1?groupedBy%5BcolumnId%5D=88040031)
